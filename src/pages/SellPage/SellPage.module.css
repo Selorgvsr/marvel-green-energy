@@ -1,0 +1,104 @@
+/* ---------- Our model ---------- */
+.model {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 48px 64px;
+  align-items: center;
+}
+
+.modelCopy {
+  flex: 1 1 420px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.modelText {
+  max-width: 560px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--color-text);
+  text-wrap: pretty;
+}
+
+/* ---------- Journey ---------- */
+.journey {
+  flex: 1 1 380px;
+  min-width: 0;
+  max-width: 540px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
+}
+
+.journeyStep {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 16px;
+  align-items: start;
+  padding: 22px 24px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: var(--color-white);
+}
+
+.journeyIndex {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  background: var(--color-mint-50);
+  color: var(--color-amber-700);
+}
+
+.journeyText {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.journeyActor {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.journeyTitle {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.journeyCopy {
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--color-text);
+}
+
+.journeyHighlight {
+  border-color: var(--color-forest);
+  background: var(--color-forest);
+  color: var(--color-white);
+}
+
+.journeyHighlight .journeyIndex {
+  background: var(--color-orange);
+  color: var(--color-ink);
+}
+
+.journeyHighlight .journeyActor {
+  color: var(--color-orange);
+}
+
+.journeyHighlight .journeyCopy {
+  color: var(--color-text-on-dark);
+}

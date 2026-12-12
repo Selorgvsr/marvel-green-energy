@@ -1,0 +1,75 @@
+.section {
+  /* Colours that shift with the band behind them. */
+  --accent-text: var(--color-amber-700);
+  --link-color: var(--color-green-600);
+  --card-surface: var(--color-mint-50);
+  position: relative;
+  padding-block: var(--section-pad);
+}
+
+.white {
+  background: var(--color-white);
+}
+
+.plain {
+  background: transparent;
+}
+
+.soft {
+  background: var(--color-mint-50);
+}
+
+.peach,
+.mint {
+  --accent-text: var(--color-amber-800);
+  --link-color: var(--color-green-700);
+  --card-surface: var(--color-white);
+  overflow: clip;
+  isolation: isolate;
+}
+
+.peach {
+  background: var(--color-peach);
+}
+
+.mint {
+  background: var(--color-mint);
+}
+
+.dark {
+  --accent-text: var(--color-orange);
+  --link-color: var(--color-white);
+  --body-text: var(--color-text-on-dark);
+  background: var(--color-forest);
+  color: var(--color-white);
+}
+
+.gradient {
+  --accent-text: var(--color-orange);
+  --link-color: var(--color-white);
+  overflow: clip;
+  isolation: isolate;
+  background: linear-gradient(110deg, #0b2e18 0%, #0a6b2b 52%, #b35e00 100%);
+  color: var(--color-white);
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+}
+
+.gap-sm {
+  gap: 24px;
+}
+.gap-compact {
+  gap: 32px;
+}
+.gap-md {
+  gap: 40px;
+}
+.gap-lg {
+  gap: 48px;
+}
+.gap-xl {
+  gap: clamp(56px, 7vw, 88px);
+}

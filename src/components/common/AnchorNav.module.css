@@ -1,0 +1,73 @@
+.nav {
+  position: sticky;
+  top: var(--header-height);
+  z-index: 40;
+  background: var(--color-white);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.track {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--container-gutter);
+  height: 56px;
+  display: flex;
+  align-items: stretch;
+  gap: 28px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.track::-webkit-scrollbar {
+  display: none;
+}
+
+.link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-ink);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.link:hover {
+  color: var(--color-green-600);
+}
+
+.number {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.underline {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 3px;
+  background: var(--color-orange);
+}
+
+/* The link row is wider than a phone, so it wraps into a tappable grid instead of scrolling sideways. */
+@media (max-width: 679px) {
+  .track {
+    height: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+    gap: 0 12px;
+    overflow: visible;
+    padding-block: 4px;
+  }
+
+  .link {
+    min-height: 44px;
+    font-size: 14px;
+    white-space: normal;
+  }
+}

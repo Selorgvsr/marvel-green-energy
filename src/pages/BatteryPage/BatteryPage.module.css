@@ -1,0 +1,875 @@
+/* ---------- Section tweaks from the design (element + class beats shared padding) ---------- */
+section.noTopPad {
+  padding-top: 0;
+}
+
+section.borderBottom {
+  border-bottom: 1px solid var(--color-border);
+}
+
+section.borderTop {
+  border-top: 1px solid var(--color-border);
+}
+
+div.gap36 {
+  gap: 36px;
+}
+
+div.gap44 {
+  gap: 44px;
+}
+
+.pair {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: stretch;
+}
+
+/* ---------- Generate → Store → Deliver ---------- */
+.process {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: stretch;
+}
+
+.processCard {
+  flex: 1 1 260px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+}
+
+.processMedia {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--color-surface-muted);
+}
+
+.processMedia img,
+.wideMedia img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.processBody {
+  padding: 22px 24px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.processHead {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.processNumber {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--color-forest);
+  color: var(--color-orange);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 14px;
+}
+
+.processTitle {
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.processText {
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--color-text);
+  text-wrap: pretty;
+}
+
+.processArrow {
+  flex: 0 0 auto;
+  align-self: center;
+  display: flex;
+  justify-content: center;
+}
+
+.processArrow span {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--color-orange);
+  color: var(--color-ink);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* When the cards stack, centre the arrows and point them down. */
+@media (max-width: 959px) {
+  .processArrow {
+    flex-basis: 100%;
+  }
+  .processArrow span {
+    transform: rotate(90deg);
+  }
+}
+
+/* ---------- Callouts ---------- */
+.checkCallout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 24px;
+  padding: 24px 28px;
+  border-radius: var(--radius-lg);
+  background: var(--color-forest);
+  color: var(--color-white);
+}
+
+.checkCallout p {
+  flex: 1 1 420px;
+  min-width: 0;
+  font-size: clamp(17px, 1.6vw, 20px);
+  line-height: 1.5;
+  font-weight: 500;
+  text-wrap: pretty;
+}
+
+.checkCircle {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--color-orange);
+  color: var(--color-ink);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.barCallout {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 22px 28px;
+  border-radius: var(--radius-lg);
+  background: #eaf7ed;
+  border: 1px solid #c4e8ce;
+}
+
+.barCallout p {
+  font-size: clamp(18px, 1.8vw, 22px);
+  line-height: 1.45;
+  font-weight: 600;
+  color: var(--color-ink);
+  text-wrap: pretty;
+}
+
+.bar {
+  flex-shrink: 0;
+  width: 6px;
+  align-self: stretch;
+  border-radius: 3px;
+  background: var(--color-orange);
+}
+
+/* ---------- Why now ---------- */
+.whyNow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px 72px;
+  align-items: flex-start;
+}
+
+.whyNowCopy {
+  flex: 1.1 1 460px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.whyNowCopy p {
+  font-size: 18px;
+  line-height: 1.65;
+  color: var(--color-text);
+  text-wrap: pretty;
+}
+
+.whyNowCopy p.whyNowStrong {
+  color: var(--color-ink);
+}
+
+.dayPanel {
+  flex: 1 1 420px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: clamp(22px, 3vw, 30px);
+  border-radius: var(--radius-lg);
+  background: var(--color-white);
+  border: 1px solid #ffe2b8;
+  box-shadow: 0 1px 2px rgba(11, 46, 24, 0.05);
+}
+
+.dayLabel {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-amber-700);
+}
+
+.dayChart {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* ---------- Legend ---------- */
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 14px;
+  color: var(--color-text-strong);
+}
+
+.dayLegend {
+  gap: 10px 20px;
+}
+
+.legendItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+}
+
+.direct,
+.solar {
+  background: var(--color-orange);
+}
+
+.stored {
+  background: var(--color-forest);
+}
+
+.onDemand {
+  background: repeating-linear-gradient(135deg, #0b2e18 0 4px, #5a8a68 4px 8px);
+}
+
+.solar,
+.storedGreen {
+  width: 12px;
+  height: 12px;
+}
+
+.storedGreen {
+  background: var(--color-green-500);
+}
+
+.demandLine {
+  width: 18px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--color-ink);
+}
+
+/* ---------- Audience & route cards ---------- */
+.audience,
+.route {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+}
+
+.audience {
+  flex: 1 1 480px;
+}
+
+.route {
+  flex: 1 1 520px;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+}
+
+.audienceDark {
+  background: var(--color-forest);
+  color: var(--color-white);
+}
+
+.audienceLight {
+  background: var(--color-white);
+  color: var(--color-ink);
+  border: 1px solid var(--color-border);
+}
+
+.wideMedia {
+  position: relative;
+  aspect-ratio: 16 / 8;
+  overflow: hidden;
+  background: var(--color-surface-muted);
+}
+
+.credit {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: rgba(11, 46, 24, 0.75);
+  font-size: 11px;
+  color: var(--color-border);
+}
+
+.audienceBody,
+.routeBody {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(26px, 3vw, 40px);
+}
+
+.audienceBody {
+  gap: 18px;
+}
+
+.routeBody {
+  gap: 22px;
+}
+
+.cardEyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-amber-800);
+}
+
+.audienceDark .cardEyebrow {
+  color: var(--color-orange);
+}
+
+.cardTitle {
+  font-size: clamp(24px, 2.4vw, 32px);
+  line-height: 1.15;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.cardText {
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--color-text);
+  text-wrap: pretty;
+}
+
+.audienceDark .cardText {
+  color: var(--color-text-on-dark);
+}
+
+.highlights li > span:first-child {
+  margin-top: 9px;
+}
+
+.highlights strong {
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.audienceDark .highlights strong {
+  color: var(--color-white);
+}
+
+.cardCta {
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+.routeIntro {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.travel {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px 22px;
+  border-radius: var(--radius-md);
+  background: var(--color-white);
+}
+
+.travelLabel,
+.routeListTitle {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.travelLabel {
+  font-size: 11px;
+}
+
+.routeListTitle {
+  font-weight: 500;
+}
+
+.timeline {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.stop {
+  position: relative;
+  display: flex;
+  gap: 14px;
+  padding-bottom: 14px;
+}
+
+.stopLast {
+  padding-bottom: 0;
+}
+
+.stopLine {
+  position: absolute;
+  left: 5px;
+  top: 16px;
+  bottom: -2px;
+  width: 2px;
+  background: var(--color-green-200);
+}
+
+.stopDot {
+  position: relative;
+  flex: none;
+  margin-top: 5px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--color-orange);
+  box-shadow: 0 0 0 3px var(--color-white);
+}
+
+.stopLast .stopDot {
+  background: var(--color-green-600);
+}
+
+.stopText {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.stopText strong {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.stopText span {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+}
+
+.travelNote {
+  padding-top: 14px;
+  border-top: 1px solid var(--color-border);
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--color-text-strong);
+  text-wrap: pretty;
+}
+
+.routeLists {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: 20px 28px;
+}
+
+.routeList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ---------- Supply options ---------- */
+.option {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 26px 26px 24px;
+  border-radius: var(--radius-lg);
+  background: var(--color-mint-50);
+  border: 1px solid var(--color-border);
+}
+
+@media (max-width: 480px) {
+  .option,
+  .processBody,
+  .checkCallout,
+  .barCallout {
+    padding-inline: 16px;
+  }
+}
+
+.optionTitle {
+  font-size: 22px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.optionText {
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: var(--color-text);
+  text-wrap: pretty;
+}
+
+.hours {
+  margin-top: auto;
+  padding-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border-top: 1px solid var(--color-border);
+}
+
+.hoursLabel {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.hourGrid {
+  display: grid;
+  grid-template-columns: repeat(24, 1fr);
+  gap: 2px;
+}
+
+.hour {
+  height: 22px;
+  border-radius: 3px;
+}
+
+.hourOff {
+  background: var(--color-border);
+}
+
+.hourDirect {
+  background: var(--color-orange);
+}
+
+.hourStored {
+  background: var(--color-forest);
+}
+
+.hourOnDemand {
+  background: repeating-linear-gradient(135deg, #0b2e18 0 4px, #5a8a68 4px 8px);
+}
+
+.hourAxis {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--color-text-muted);
+}
+
+.smallNote {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+/* ---------- Route table ---------- */
+.tableWrap {
+  overflow-x: auto;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-white);
+}
+
+.table {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* Stack each route into a block so the guide can be read without sideways scrolling. */
+@media (max-width: 639px) {
+  .table {
+    display: block;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .table caption {
+    display: block;
+    width: 100%;
+  }
+
+  .table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .table,
+  .table tbody,
+  .table tr,
+  .table th,
+  .table td {
+    display: block;
+  }
+
+  .table,
+  .table caption {
+    width: 100%;
+  }
+
+  .table caption {
+    padding: 16px 16px 8px;
+  }
+
+  .table tbody tr {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .table tbody tr:last-child {
+    border-bottom: 0;
+  }
+
+  .table tbody th,
+  .table tbody td {
+    padding: 0;
+    border: 0;
+  }
+
+  .table tbody td {
+    margin-top: 4px;
+  }
+}
+
+.table caption {
+  caption-side: top;
+  text-align: left;
+  padding: 18px 22px 6px;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.table thead th {
+  text-align: left;
+  padding: 12px 22px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.sizeCol {
+  width: 38%;
+}
+
+.table tbody th,
+.table tbody td {
+  padding: 14px 22px;
+  vertical-align: top;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.table tbody tr:last-child th,
+.table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.table tbody th {
+  text-align: left;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.table tbody td {
+  color: var(--color-text);
+}
+
+.regNote {
+  max-width: 820px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--color-text-muted);
+  text-wrap: pretty;
+}
+
+/* ---------- Industries ---------- */
+.industries {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 12px;
+}
+
+.industry {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 28px;
+  min-height: 140px;
+  padding: 22px 24px;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.industryLabel {
+  font-size: 19px;
+  line-height: 1.3;
+  font-weight: 600;
+}
+
+/* ---------- Buying steps ---------- */
+.buySteps {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: 24px 20px;
+}
+
+.buyStep {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.buyStepHead {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.buyStepNumber {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--color-forest);
+  color: var(--color-orange);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.buyStepNumberLast {
+  background: var(--color-orange);
+  color: var(--color-ink);
+}
+
+.buyStepLine {
+  flex: 1;
+  height: 2px;
+  background: var(--color-border-alt);
+}
+
+.buyStepLineLast {
+  background: transparent;
+}
+
+.buyStepTitle {
+  font-size: 19px;
+  line-height: 1.3;
+  font-weight: 600;
+}
+
+.buyStepText {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--color-text);
+  text-wrap: pretty;
+}
+
+.allLink {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--link-color);
+  text-decoration: none;
+}
+
+.allLink:hover {
+  color: var(--color-ink);
+}
+
+/* ---------- Closing CTA ---------- */
+div.closing {
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.closingText {
+  max-width: 640px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--color-text-on-dark);
+  text-wrap: pretty;
+}
+
+.closingActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 8px;
+}

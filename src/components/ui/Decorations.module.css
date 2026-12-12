@@ -1,0 +1,32 @@
+.sunburstCorner,
+.sunburstCta,
+.rings {
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.sunburstCorner {
+  top: -90px;
+  right: -90px;
+  width: 360px;
+  height: 360px;
+  opacity: 0.55;
+}
+
+.sunburstCta {
+  right: -60px;
+  top: 50%;
+  width: 420px;
+  height: 420px;
+  transform: translateY(-50%);
+  opacity: 0.1;
+}
+
+.rings {
+  left: -120px;
+  bottom: -120px;
+  width: 380px;
+  height: 380px;
+  opacity: 0.16;
+}

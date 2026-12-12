@@ -1,0 +1,308 @@
+/* ---------- Enquiry band ---------- */
+.enquiry {
+  padding: clamp(56px, 7vw, 96px) 0;
+  background: var(--color-peach);
+}
+
+.enquiryInner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+/* ---------- Contact info aside ---------- */
+.info {
+  flex: 1 1 300px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.officePhoto {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.figure {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--color-surface-muted);
+}
+
+.figure img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.credit {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: rgba(11, 46, 24, 0.75);
+  font-size: 11px;
+  color: var(--color-border);
+}
+
+.caption {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+}
+
+.infoTitle {
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.detail {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--color-border-alt);
+}
+
+.detailLabel {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.detailLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.detailLinks a {
+  align-self: flex-start;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--color-ink);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.detailLinks a:hover {
+  color: var(--color-green-700);
+}
+
+/* Bigger tap targets on phones; desktop keeps the design's spacing. */
+@media (max-width: 767px) {
+  .detailLinks a {
+    padding-block: 6px;
+  }
+}
+
+.office {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--color-ink);
+}
+
+.officeName {
+  font-weight: 600;
+}
+
+.mapLink {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-green-700);
+  text-decoration: none;
+}
+
+.mapLink:hover {
+  color: var(--color-ink);
+}
+
+.handling {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.handlingTitle {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.handlingText {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--color-text);
+  text-wrap: pretty;
+}
+
+/* ---------- Form card ---------- */
+.formCard {
+  flex: 2 1 560px;
+  min-width: 0;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: clamp(24px, 4vw, 44px);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.formHead {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.formTitle,
+.confirmationTitle {
+  font-size: clamp(26px, 2.8vw, 34px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.formTitle {
+  line-height: 1.1;
+}
+
+.formNote {
+  font-size: 15px;
+  color: var(--color-text-muted);
+}
+
+.required {
+  color: var(--color-error);
+}
+
+.alert {
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+  background: #fdf0ee;
+  color: #8a1c12;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 22px 16px;
+}
+
+.submit {
+  align-self: flex-start;
+  padding: 0 28px;
+}
+
+@media (max-width: 640px) {
+  .submit {
+    align-self: stretch;
+    width: 100%;
+  }
+
+  .confirmationActions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .backLink {
+    justify-content: center;
+  }
+
+  .formCard {
+    padding: 20px 16px;
+  }
+}
+
+/* ---------- Confirmation ---------- */
+.confirmation {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  outline: none;
+}
+
+.confirmationIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--color-orange);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-ink);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.confirmationTitle {
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+.confirmationText {
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--color-text);
+}
+
+.reference {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  color: var(--color-ink);
+  background: var(--color-mint-50);
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+
+.muted {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--color-text);
+}
+
+.confirmationActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 20px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-green-700);
+  text-decoration: none;
+}
+
+.backLink:hover {
+  color: var(--color-ink);
+}

@@ -1,0 +1,46 @@
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.heading {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 18px;
+  border-top: 2px solid var(--color-ink);
+}
+
+.number {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--accent-text, var(--color-amber-700));
+}
+
+.title {
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.lg {
+  gap: 12px;
+  padding-top: 20px;
+}
+
+.lg .title {
+  font-size: 21px;
+}
+
+.text {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--color-text);
+  text-wrap: pretty;
+}

@@ -1,0 +1,36 @@
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 64px;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.titleBlock {
+  flex: 1 1 480px;
+  min-width: 0;
+  max-width: 760px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.fit {
+  flex: 0 1 auto;
+}
+
+.intro {
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--body-text, var(--color-text));
+  text-wrap: pretty;
+}
+
+.aside {
+  flex: 1 1 320px;
+  max-width: 460px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--body-text, var(--color-text));
+  text-wrap: pretty;
+}

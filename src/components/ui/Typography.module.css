@@ -1,0 +1,37 @@
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-text, var(--color-amber-700));
+}
+
+.heading {
+  font-size: var(--fs-h2);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  font-weight: 600;
+  text-wrap: balance;
+}
+
+.text {
+  color: var(--color-text);
+  text-wrap: pretty;
+}
+
+.text15 {
+  font-size: 15px;
+  line-height: 1.6;
+}
+.text16 {
+  font-size: 16px;
+  line-height: 1.6;
+}
+.text17 {
+  font-size: 17px;
+  line-height: 1.65;
+}
+.text18 {
+  font-size: 18px;
+  line-height: 1.65;
+}

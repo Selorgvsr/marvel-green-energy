@@ -1,0 +1,37 @@
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.tile {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius-md);
+  background: var(--color-cream);
+  color: var(--accent-text, var(--color-amber-700));
+}
+
+.tileDark {
+  background: rgba(255, 255, 255, 0.14);
+  color: var(--color-white);
+}
+
+.index {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--accent-text, var(--color-amber-700));
+}
+
+.indexSm {
+  font-size: 12px;
+}
+
+.indexDark {
+  color: rgba(255, 255, 255, 0.85);
+}

@@ -1,0 +1,74 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 28px;
+  border-radius: var(--radius-md);
+}
+
+.auto {
+  background: var(--card-surface, var(--color-mint-50));
+}
+
+.soft {
+  background: var(--color-mint-50);
+  border: 1px solid var(--color-border);
+}
+
+.outlined {
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+}
+
+.dark {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: var(--color-white);
+}
+
+.number {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--accent-text, var(--color-amber-700));
+}
+
+.title {
+  font-size: 21px;
+  line-height: 1.25;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.titleLg {
+  font-size: 22px;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--color-text);
+  text-wrap: pretty;
+}
+
+.dark .body {
+  color: var(--color-text-on-dark);
+}
+
+/* Compact card */
+.sm {
+  gap: 10px;
+  padding: 24px;
+}
+
+.sm .title {
+  font-size: 18px;
+  line-height: 1.3;
+  color: var(--color-ink);
+}
+
+.sm .body {
+  font-size: 15px;
+}

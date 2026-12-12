@@ -1,0 +1,66 @@
+/* Design tokens taken from the Marvel Green Energy handoff. */
+:root {
+  /* Typography */
+  --font-sans: 'Instrument Sans', system-ui, sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, monospace;
+
+  /* Ink & greens */
+  --color-ink: #10261a;
+  --color-forest: #0b2e18;
+  --color-forest-800: #0f3a1f;
+  --color-forest-700: #134526;
+  --color-footer: #082312;
+  --color-footer-rule: #163a23;
+  --color-green-700: #05661f;
+  --color-green-600: #067a27;
+  --color-green-500: #08a635;
+  --color-green-400: #3dbf5f;
+  --color-green-200: #cdefd6;
+  --color-mint: #d3f0dc;
+  --color-mint-50: #f3f8f4;
+  --color-mint-25: #eef4ef;
+
+  /* Oranges & ambers */
+  --color-orange: #ff9404;
+  --color-orange-300: #ffb24d;
+  --color-amber-700: #a85800;
+  --color-amber-800: #8a4700;
+  --color-peach: #ffe0b8;
+  --color-peach-200: #ffe6c4;
+  --color-cream: #fff4e5;
+
+  /* Neutrals */
+  --color-white: #ffffff;
+  --color-text: #4b5b51;
+  --color-text-muted: #5c6a61;
+  --color-text-strong: #2a3a30;
+  --color-text-on-dark: #c8d6cc;
+  --color-text-on-dark-muted: #93a89a;
+  --color-surface-muted: #e8eeea;
+  --color-border: #e3eae5;
+  --color-border-alt: #d6dfd9;
+  --color-border-strong: #c4cfc8;
+  --color-border-input: #7f8d84;
+  --color-error: #b42318;
+
+  /* Layout */
+  --container-max: 1280px;
+  --container-gutter: 24px;
+  --header-height: 72px;
+  --section-pad: clamp(72px, 9vw, 112px);
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 14px;
+  --radius-xl: 16px;
+  --radius-pill: 999px;
+
+  /* Type scale */
+  --fs-display: clamp(42px, 6vw, 76px);
+  --fs-hero: clamp(40px, 5.4vw, 66px);
+  --fs-h2: clamp(30px, 3.6vw, 46px);
+  --fs-lead: clamp(17px, 1.5vw, 19px);
+
+  --transition-fast: 0.15s ease;
+}
